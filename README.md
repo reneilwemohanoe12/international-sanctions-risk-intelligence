@@ -91,7 +91,7 @@ The report includes the research methodology, regulatory assessment, analytical 
 
 ### Supporting Analytical Workbook
 
-[Download Final Excel Intelligence Workbook](./International_Sanctions_Workbook_Final.xlsx)
+[Download Final Excel Intelligence Workbook](./International_Sanctions_Workbook_Final.xlsx.xlsx)
 
 The workbook contains five structured worksheets:
 
